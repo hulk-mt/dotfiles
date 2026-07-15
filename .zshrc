@@ -23,3 +23,17 @@ export PYENV_ROOT="$HOME/.pyenv"
 # nvm
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && . "$NVM_DIR/nvm.sh"
+
+
+# fzf
+[ -f ~/.fzf.zsh ] && source ~/.fzf.zsh
+export FZF_DEFAULT_COMMAND='rg --files --hidden --follow --glob "!.git/*"'
+export FZF_DEFAULT_OPTS='--height 40% --layout=reverse --border'
+
+# eza alias (ls replacement)
+alias ls="eza --icons"
+alias ll="eza -lah --icons --git"
+alias lt="eza --tree --level=2 --icons"
+
+# bat alias (cat replacement)
+alias cat="bat --paging=never"
